@@ -7,6 +7,7 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     # URL base del contrato: /api/v1/
     path("api/v1/auth/", include("cuentas.urls")),
+    path("api/v1/", include("eventos.urls")),
     # Cualquier otra ruta: 404 en JSON (también con DEBUG=True)
     re_path(r"^.*$", no_encontrado),
 ]
